@@ -1,39 +1,7 @@
-![Vocalis - Speech-to-Speech AI Assistant](https://lex-au.github.io/Vocalis/Vocalis_Header.png)
-
-# Vocalis
-
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![React](https://img.shields.io/badge/React-18-61DAFB.svg?logo=react&logoColor=white)](https://reactjs.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.109.2-009688.svg?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![Whisper](https://img.shields.io/badge/Whisper-Faster--Whisper-yellow.svg)](https://github.com/guillaumekln/faster-whisper)
-[![Python](https://img.shields.io/badge/Python-3.10-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
-
-A sophisticated speech-to-speech AI assistant built on a modern React + FastAPI stack. Vocalis delivers a hyper-responsive, low-latency conversational experience with real-time audio streaming, barge-in interruption, vision understanding, and persistent session management.
-
 > **Author**: Muhammad Muazzain — [muhammadmuazzain07@gmail.com](mailto:muhammadmuazzain07@gmail.com)
 
 ---
 
-## Demo Video
-
-[![Watch the demo](https://lex-au.github.io/Vocalis/Demonstration_Video.png)](https://www.youtube.com/watch?v=2slWwsHTNIA)
-
----
-
-## Changelog
-
-**v1.5.0** — Vision Update *(April 12, 2025)*
-- Added image analysis powered by SmolVLM-256M-Instruct
-- Seamless image upload and multi-modal conversation support
-- Advanced session management (save, load, rename, delete)
-- Cleaner UI with central call button and simplified sidebar
-
-**v1.0.0** — Initial Release *(March 31, 2025)*
-- Real-time barge-in interruption for natural conversation flow
-- Ultra low-latency audio streaming with adaptive buffering
-- AI-initiated greetings and silence-based follow-ups
-- Dynamic state-aware visual feedback system
-- CUDA acceleration with CPU fallback
 
 ---
 
